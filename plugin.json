@@ -1,0 +1,19 @@
+{
+  "name": "Brazz",
+  "manufacturer": "GreasyCratez",
+  "version": "0.1.0",
+  "sdk-version": "1.2",
+  "format": "vst2",
+  "kind": "instrument",
+  "uid": "Brzz",
+  "numInputs": 0,
+  "numOutputs": 2,
+  "category": "Synth",
+  "supportsMPE": true,
+  "file32": "VST/brazz-arm32.so",
+  "file64": "VST/brazz-arm64.so",
+  "description": "Hybrid experimental brass synthesizer combining classic detuned analog poly-brass, physical lip-reed waveguide overblowing, resonant phase distortion, self-FM cyber-brass, Chebyshev / West-Coast wavefolding, Burgers acoustic shockwave steepening, morphable mutant bores (Trumpet, French Horn, 60ft Foghorn, Glass, Metallic Gong), a 3-input diode filter, Vox-Brass talking formants, metallic gong diffuser, one-tap Forge patch inventor, full MPE with selectable Press/Slide destinations, and an exposed circuit-bent BENT board (REV GC-101).",
+  "author": "GreasyCratez",
+  "url": "https://greasy.wtf/cratez",
+  "license": "MIT"
+}

@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "id": "brazz",
+  "kind": "instrument",
+  "style": "macro-hybrid",
+  "family": "Synth",
+  "tags": [
+    "brass",
+    "horns",
+    "physical-modeling",
+    "wavefolder",
+    "formant",
+    "mpe",
+    "circuit-bent",
+    "analog-modeling"
+  ],
+  "clap": [
+    "instrument",
+    "synthesizer",
+    "stereo"
+  ],
+  "vst3": "Instrument|Synth"
+}
